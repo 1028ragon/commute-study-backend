@@ -287,10 +287,10 @@ cp .env.example .env
 
 | 역할 | 이름 |
 | --- | --- |
-| 🎨 프론트엔드 | 박성수 · 한서연 |
-| ⚙️ 백엔드 | 유소영 · 김동현 |
+| 🎨 프론트엔드 | [박성수](https://github.com/PArksEoNgsOU) · [한서연](https://github.com/seoyn95) |
+| ⚙️ 백엔드 | [유소영](https://github.com/1028ragon) · [김동현](https://github.com/hy-1un) |
 | ✏️ 디자인 | 박예주 |
-| 🤖 AI | 박일하 |
+| 🤖 AI | [박일하](https://github.com/ParkIlha) |
 
 <div align="center">
 <br/>
